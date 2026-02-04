@@ -1,0 +1,7 @@
+D:\wwwroot\Kiss Edina\ChatApp\ChatApp\bin\Debug\ChatApp.exe.config
+D:\wwwroot\Kiss Edina\ChatApp\ChatApp\bin\Debug\ChatApp.exe
+D:\wwwroot\Kiss Edina\ChatApp\ChatApp\bin\Debug\ChatApp.pdb
+D:\wwwroot\Kiss Edina\ChatApp\ChatApp\obj\Debug\ChatApp.csprojAssemblyReference.cache
+D:\wwwroot\Kiss Edina\ChatApp\ChatApp\obj\Debug\ChatApp.csproj.CoreCompileInputs.cache
+D:\wwwroot\Kiss Edina\ChatApp\ChatApp\obj\Debug\ChatApp.exe
+D:\wwwroot\Kiss Edina\ChatApp\ChatApp\obj\Debug\ChatApp.pdb
